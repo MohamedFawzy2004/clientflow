@@ -4,6 +4,8 @@
 
 TypeScript · React 19 · Express 5 · PostgreSQL 17 · Prisma 7 · Playwright
 
+[Architecture](#architecture) · [Security](#security-in-brief) · [Quality evidence](docs/27_RELEASE_QUALITY_PASSPORT.md) · [Run locally](#run-it-locally)
+
 > **Status: portfolio project.**
 >
 > - **Not in customer use:** no real agency or client has used it.
